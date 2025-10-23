@@ -1,0 +1,3 @@
+Total cards for 'Senior QA Lead': 10
+Found candidate 'John Doe' in row 1
+Row 1 Candidate status: Shortlisted

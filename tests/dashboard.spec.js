@@ -6,7 +6,6 @@ import { PageFactory } from '../config/PageFactory.js';
 
 test('Dashboard: verify header and click detail', async () => {
   const { page, context } = await setupTestEnvironment();
-
    const dashboardPage = PageFactory.create(page, 'dashboard');
 
   await dashboardPage.navigateTo();

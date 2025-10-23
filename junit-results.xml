@@ -1,0 +1,44 @@
+<testsuites id="" name="" tests="1" failures="1" skipped="0" errors="0" time="32.466011999994514">
+<testsuite name="dashboard.spec.js" timestamp="2025-10-23T14:06:16.500Z" hostname="chromium" tests="1" failures="1" skipped="0" time="29.9" errors="0">
+<testcase name="Dashboard: verify header and click detail" classname="dashboard.spec.js" time="29.9">
+<failure message="dashboard.spec.js:7:5 Dashboard: verify header and click detail" type="FAILURE">
+<![CDATA[  [chromium] › dashboard.spec.js:7:5 › Dashboard: verify header and click detail ───────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: locator('h6')
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" with timeout 5000ms
+      - waiting for locator('h6')
+
+
+       at ..\components\BaseComponent.js:19
+
+      17 |
+      18 |   async isVisible() {
+    > 19 |     await expect(this.element).toBeVisible();
+         |                                ^
+      20 |   }
+      21 |
+      22 |   async getText() {
+        at HeaderComponent.isVisible (C:\javascript\2025\playwright-JS - Unified\components\BaseComponent.js:19:32)
+        at DashboardPage.navigateTo (C:\javascript\2025\playwright-JS - Unified\pages\DashboardPage.js:14:23)
+        at C:\javascript\2025\playwright-JS - Unified\tests\dashboard.spec.js:12:3
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\dashboard-Dashboard-verify-header-and-click-detail-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\dashboard-Dashboard-verify-header-and-click-detail-chromium\test-failed-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
